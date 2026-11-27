@@ -372,7 +372,7 @@ export function CollectionGrid({ onSelect }: { onSelect: (collectionId: string) 
 export function ProductCard({
   product,
   selectedVariant,
-  onSelectVariant,
+  onSelectVariant: _onSelectVariant,
   onQuickView,
   onAdd,
 }: {
@@ -436,19 +436,6 @@ export function ProductCard({
             ))}
           </div>
         )}
-        <div className="variant-list" aria-label={`Sizes for ${product.name}`}>
-          {product.variants.map((item, index) => (
-            <button
-              className={cn('variant-pill', selectedVariant === index && 'is-selected')}
-              type="button"
-              key={`${item.label}-${index}`}
-              aria-pressed={selectedVariant === index}
-              onClick={() => onSelectVariant(index)}
-            >
-              {item.label}
-            </button>
-          ))}
-        </div>
         <button
           className="button button--dark button--rounded product-card__add"
           type="button"
@@ -826,12 +813,6 @@ export function SiteFooter({ settings }: { settings: StoreSettings }) {
                   <Clock className="w-3.5 h-3.5 text-amber-500 inline mr-1.5" aria-hidden="true" />
                   Workshop Hours:
                 </span>
-                <p className="footer-hours-open-now">
-                  <span className="footer-live-badge">
-                    <span className="footer-live-dot" aria-hidden="true" />
-                    Open now &bull; Open 24 hours
-                  </span>
-                </p>
                 <p className="footer-hours-detail">
                   Monday – Sunday (24 Hours Daily)
                 </p>

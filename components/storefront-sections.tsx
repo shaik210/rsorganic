@@ -502,7 +502,7 @@ export function StorySection() {
               <div className="story-founders-art-wrap">
                 <img
                   src="/founders-line-art.png?v=2"
-                  alt="Minimalist continuous line art illustration of the husband & wife founders of Roots to Soul Organic"
+                  alt="Minimalist continuous line art illustration of the founders of Roots to Soul Organic"
                   className="story-founders-img"
                 />
               </div>
@@ -510,7 +510,7 @@ export function StorySection() {
                 <span className="story-founders-badge">The Founders</span>
                 <h4 className="story-founders-title">A Journey of Two</h4>
                 <p className="story-founders-desc">
-                  &ldquo;With the support and involvement of my husband, what began as a personal homemade solution grew into Roots to Soul Organic.&rdquo;
+                  &ldquo;Together, what began as our personal homemade solution grew into Roots to Soul Organic.&rdquo;
                 </p>
                 <div className="story-founders-meta">
                   <span>Sunnah Inspired</span>
@@ -569,7 +569,7 @@ export function StorySection() {
                 What started as a personal effort gradually became something bigger. When we began sharing our products with others, people started noticing the results, placing orders and recommending them to their family and friends.
               </p>
               <p className="story-chapter__highlight">
-                Their trust and encouragement inspired us to take this small initiative forward. With the support and involvement of my husband, what began as a homemade solution slowly grew into <strong>Roots to Soul Organic</strong>.
+                Their trust and encouragement inspired us to take this small initiative forward. Together, what began as our homemade solution slowly grew into <strong>Roots to Soul Organic</strong>.
               </p>
             </article>
 

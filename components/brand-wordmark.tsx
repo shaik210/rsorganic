@@ -109,7 +109,7 @@ export function RootsToSoulWordmark({
 }) {
   return (
     <span className={cn('roots-to-soul-wordmark', inverted && 'roots-to-soul-wordmark--inverted', className)}>
-      Roots to S<BotanicalSproutChar char="o" inverted={inverted} />ul
+      Roots to Soul
     </span>
   )
 }

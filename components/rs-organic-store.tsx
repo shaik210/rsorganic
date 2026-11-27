@@ -39,7 +39,7 @@ export function RsOrganicStore() {
   const [settings, setSettings] = useState<StoreSettings>(initialSettings)
   const [leads, setLeads] = useState<WholesaleLead[]>([])
   const [cart, setCart] = useState<CartLine[]>([])
-  
+
   // Filter & Search states
   const [searchQuery, setSearchQuery] = useState('')
   const [activeCollection, setActiveCollection] = useState('all')
@@ -62,11 +62,11 @@ export function RsOrganicStore() {
       if (savedSettings) {
         const parsed = JSON.parse(savedSettings)
         if (parsed.primaryWhatsapp === '8639261791') {
-          parsed.primaryWhatsapp = '9491727337'
+          parsed.primaryWhatsapp = '8639261791'
         }
         setSettings(parsed)
       }
-    } catch {}
+    } catch { }
   }, [])
 
   // Comprehensive global filtering & searching
@@ -155,7 +155,7 @@ export function RsOrganicStore() {
     setLeads(updated)
     try {
       localStorage.setItem('rs_leads', JSON.stringify(updated))
-    } catch {}
+    } catch { }
     setWholesaleOpen(false)
     showToast('Wholesale enquiry received! Our team will get back to you.')
   }

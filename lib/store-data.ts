@@ -276,7 +276,7 @@ export const initialProducts: StoreProduct[] = [
 
 export const initialSettings: StoreSettings = {
   announcement: '✦ Sunnah-Inspired Herbal Care • 10,000+ Happy Customers Worldwide • Direct From Manufacturer ✦',
-  primaryWhatsapp: '9491727337',
+  primaryWhatsapp: '8639261791',
   secondaryPhone: '7569661791',
 }
 

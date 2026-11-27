@@ -2,7 +2,6 @@
 
 import React from 'react'
 import { cn } from '@/lib/utils'
-import { RootsToSoulWordmark, BotanicalStarO, BotanicalSproutChar } from './brand-wordmark'
 
 export function BrandMark({ compact = false, className }: { compact?: boolean; className?: string }) {
   return (
@@ -15,12 +14,9 @@ export function BrandMark({ compact = false, className }: { compact?: boolean; c
         <img src="/roots-to-soul-logo.png" alt="Roots to Soul Organic Logo" />
       </span>
       <span className="brand-mark__wording">
-        <span className="brand-mark__title">
-          <RootsToSoulWordmark />
-        </span>
-        <small className="brand-mark__tagline">
-          <BotanicalStarO char="O" />RGANIC &bull; NATURE IN EVERY DROP
-        </small>
+        <span className="brand-mark__organic">ORGANIC</span>
+        <span className="brand-mark__title">Roots to Soul</span>
+        <span className="brand-mark__tagline">Nature in Every Drop</span>
       </span>
     </a>
   )
